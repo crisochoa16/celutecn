@@ -18,3 +18,7 @@ build/
 *.log
 .DS_Store
 Thumbs.db
+
+# Instrucciones locales de asistentes
+backend/AGENTS.md
+backend/CLAUDE.md
