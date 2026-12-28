@@ -2,6 +2,18 @@
 
 Sistema web para administrar clientes, créditos, cuotas y pagos de celulares vendidos a crédito.
 
+## Descargar el proyecto
+
+Abrir PowerShell y ejecutar:
+
+```powershell
+
+git clone https://github.com/crisochoa16/celutecn.git
+
+cd celutecn
+
+```
+
 ## Requisitos
 
 - PHP 8.3 o superior.
