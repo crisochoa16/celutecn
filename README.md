@@ -153,15 +153,10 @@ La base de datos del proyecto se llama `celutecn_cartera` y utiliza MySQL.
 
 1. Abrir el símbolo del sistema de Windows (CMD).
 2. Ir a la carpeta principal del proyecto:
-
-```cmd
-cd /d "C:\Users\PC\Documents\VS CODE\celutecn"
-```
-
 3. Ejecutar el siguiente comando:
 
 ```cmd
-mysqldump -u root -p --single-transaction celutecn_cartera > backup_celutecn.sql
+mysqldump -u root -p --single-transaction celutecn_cartera > "%USERPROFILE%\Documents\backup_celutecn.sql"
 ```
 
 4. Ingresar la contraseña de MySQL cuando sea solicitada.
@@ -172,11 +167,6 @@ Se generará el archivo `backup_celutecn.sql` con la estructura y los datos de l
 
 1. Abrir el símbolo del sistema de Windows (CMD).
 2. Ir a la carpeta donde se encuentra el respaldo:
-
-```cmd
-cd /d "C:\Users\PC\Documents\VS CODE\celutecn"
-```
-
 3. Si la base de datos no existe, crearla previamente desde MySQL Workbench:
 
 ```sql
@@ -186,14 +176,13 @@ CREATE DATABASE celutecn_cartera;
 4. Ejecutar el siguiente comando:
 
 ```cmd
-mysql -u root -p celutecn_cartera < backup_celutecn.sql
+mysql -u root -p celutecn_cartera < "%USERPROFILE%\Documents\backup_celutecn.sql"
 ```
 
 5. Ingresar la contraseña de MySQL cuando sea solicitada.
 
 La restauración recuperará las tablas y los datos guardados en el respaldo.
 
-**Importante:** guardar el archivo de respaldo en un lugar seguro. No compartir la contraseña de MySQL ni incluirla en el repositorio del proyecto.
 
 ## B4. Caso de pago duplicado
 
@@ -201,4 +190,3 @@ Si una cajera informa que un pago aparece dos veces, primero se debe revisar la 
 
 Si se encuentran dos registros con la misma referencia, se debe comprobar cuál es el correcto y verificar que el saldo de la deuda no se haya descontado dos veces.
 
-No se debe borrar ni modificar ningún registro hasta confirmar qué ocurrió.
