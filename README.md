@@ -62,7 +62,7 @@ Configurar en el archivo `.env` los datos de conexión a MySQL, incluyendo la co
 Ejecutar las migraciones:
 
 ```powershell
-php artisan migrate
+php artisan migrate --seed
 ```
 
 Cargar los datos de demostración:
